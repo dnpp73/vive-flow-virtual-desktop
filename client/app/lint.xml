@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- HTC VIVE Flow runs Android 9 (API 28, 4KB page size, arm64-v8a) permanently with Wave Native SDK 5.6.0. -->
+    <issue id="ExpiredTargetSdkVersion" severity="ignore" />
+    <issue id="OldTargetApi" severity="ignore" />
+    <!-- Proprietary prebuilt libwvr_api.so inside com.htc.vr:wvr_client:5.6.0 is 4KB-aligned and ARM-only -->
+    <issue id="Aligned16KB" severity="ignore" />
+    <issue id="ChromeOsAbiSupport" severity="ignore" />
+    <!-- Keep pinned reproducible Gradle / AGP versions without failing offline/hermetic CI checks -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="NewerVersionAvailable" severity="ignore" />
+</lint>

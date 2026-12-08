@@ -1,0 +1,14 @@
+# Copy this file to client/local.properties (gitignored) and fill in your local paths.
+
+# Path to Android SDK (optional if ANDROID_HOME or ANDROID_SDK_ROOT is set)
+sdk.dir=/path/to/Android/sdk
+
+# Path to the local Maven repo directory inside the extracted HTC Wave Native SDK 5.6.0
+# Download from HTC Developer Portal: https://developer.vive.com/resources/vive-wave/
+wave.sdk.repo=/path/to/wave_5.6.0_native/repo
+
+# Optional: Release APK signing keystore (can also be supplied via VFD_KEYSTORE_* env vars)
+# release.storeFile=/path/to/release.keystore
+# release.storePassword=change-me
+# release.keyAlias=release
+# release.keyPassword=change-me

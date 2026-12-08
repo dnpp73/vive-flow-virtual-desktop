@@ -1,0 +1,16 @@
+.DS_Store
+*.iml
+*.keystore
+*.jks
+build-host-tests/
+bin/
+third_party/sill/.build/
+third_party/sill/.swiftpm/
+third_party/wave_sdk/
+client/local.properties
+client/.gradle/
+client/.kotlin/
+client/.idea/
+client/build/
+client/app/build/
+client/app/.cxx/
